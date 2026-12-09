@@ -251,7 +251,7 @@ letaknya di sini ya kak: https://prnt.sc/fDgslRZRhLE2 `,
   '#selamatwd': `selamat atas kemenangannya ya kak🤩 kami do'akan semoga mendapat JACKPOT MAXWIN di kesempatan berikutnya kak🥳🥳🥳
 jangan lupa ajak teman-temannya bermain di situs kami ya kak🥰😍 Withdraw berapapun pasti dibayar💸💸💸 `,
   
-  '#selesaikanpromo': 'silakan diselesaikan TO/TurnOver dari promonya, agar dapat berpindah permainan ke provider lain/melakukan withdraw ya, kak ^^ ',
+  '#selesaikanpromo': 'silakan diselesaikan TO/TurnOver dari promonya, agar dapat berpindah permainan ke provider lain/melakukan withdraw ya, kak',
   
   '#rollingan': `hasil total taruhan/TurnOver permainan Slot dari hari Senin - Minggu, akan dibagikan setiap hari Selasa - Rabu maksimal pukul 23:00 WIB.
 Syarat minimal TurnOver sebesar 100.000,-
@@ -366,10 +366,10 @@ Khusus provider: Pragmatic Play, Pragmatic Play Pop, No Limit City, Cosmo Play, 
 * Setiap bonus yang telah di claim harus menyelesaikan turnover di provider game sesuai yang sudah di pilih di awal setelah bett gratis selesai dan bisa di selesaikan di bett berapapun, setelah turnover selesai baru bisa berpindah ke provider game lainnya.
 
 Cara claim Bonus :
-- Klik menu deposit
-- Klik banner bonus FREE ROUND 5X yang di inginkan
-- Masukkan Nominal deposit sesuai yang di inginkan (Minimal 20.000 & 100.000) lalu SUBMIT
-- Di haruskan transfer nominal sesuai dengan kode unik yang tertera di formulir deposit. `,
+- Klik menu DEPOSIT
+- Klik banner bonus FREE ROUND 5X yang diinginkan
+- Masukkan nominal deposit sesuai yang diinginkan (Minimal 20.000 & 100.000) lalu SUBMIT
+- Wajib transfer nominal sesuai dengan kode unik yang tertera di formulir deposit. `,
   
   '#artifreeround': `Bonus Free Round 5x adalah bonus yang di berikan dalam bentuk GRATIS 5x bett / spin di
 Bett 800 ( BUKAN FREE SPIN / SCATTER) dan hanya berlaku di provider tertentu yang
@@ -438,7 +438,7 @@ Contoh: jika yang muncul 50.058 maka transfer juga sesuai nominal tersebut kak `
 
 -Pilih menu Deposit di halaman utama
 -Pilih metode deposit Transfer Bank
--Pilih BNI/BCA
+-Pilih BNI/BCA/BRI/MANDIRI
 -Masukan nominal depositnya
 -Klik Deposit
 -Nanti akan muncul nomor rekening deposit di website kami ya kak
@@ -535,7 +535,7 @@ Selamat mencoba, semoga berhasil kak🙏🏻😊 `,
   
   '#bahas': 'mohon maaf kakak kami tidak mengerti apa yang kakak maksud 😊 ',
   
-  '#bahas2': `Mohon maaf kakak kami hanya melayani chat seputar kendala deposit, withdraw, atau tidak dapat mengakses website kami 🙂 mohon dipahami ya kak^^ `,
+  '#bahas2': `maaf, kami hanya melayani chat seputar kendala deposit, withdraw, atau kendala di website kami ya, kak `,
   
   '#bahas3': 'mohon gunakan kosakata dan tatanan huruf yang benar agar dapat dimengerti kak ^^ ',
   

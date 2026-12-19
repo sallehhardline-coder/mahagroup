@@ -20,27 +20,27 @@ function saveHashtags(hashtags) {
 
 // Database Hashtag
 const responses = {
-  '#cancelwddone': 'proses pembatalan withdraw telah selesai kak, dan saldo sudah kami kembalikan ke dompet utama ya kakak. Silakan dicek kembali kak^^',
+  '#cancelwddone': 'proses pembatalan withdraw telah selesai kak, dan saldo sudah kami kembalikan ke dompet utama ya kakak. Silakan dicek kembali kak',
   
-  '#ajukanulangwd': 'withdraw kakak sudah kami cancel ya, silakan ajukan ulang withdrawnya kak :)',
+  '#ajukanulangwd': 'withdraw kakak sudah kami cancel ya, silakan ajukan ulang withdrawnya kak🙂',
   
-  '#reklimit': 'Mohon maaf atas kendala yang terjadi ya kak, kami tidak dapat memproses withdraw ke nomor rekening kakak yang terdaftar dikarenakan rekening kakak terindikasi mengalami limit bulanan ya kak',
+  '#reklimit': 'kami tidak dapat memproses withdraw ke data rekening yang terdaftar dikarenakan rekening Anda terindikasi mengalami limit bulanan ya kak🙂',
 
   '#rekinvalid': `withdraw kakak tidak dapat kami proses karena data rekening terdaftarnya itu INVALID/SALAH/SUDAH TIDAK AKTIF ya kak. Silakan dicek data rekeningya di bagian Detail Bank kak.
   
   Letak "Detail Bank" ada di sini ya kak: https://prnt.sc/yCEvPr5tNW2p`,
 
-  '#depobedabank': 'bisa ya kak, silahkan transfer sesuai nominal yang tertera pada form deposit ^^ ',
+  '#depobedabank': 'bisa ya kak, silahkan transfer sesuai nominal yang muncul pada form deposit🙂 ',
 
   '#depomasihproses': 'untuk bukti transfer yang masih dalam keterangan "Pembayaran Diproses / Transaksi sedang diproses / Pembayaran Tertunda" mohon ditunggu dan dicek secara berkala pada M-Banking/Ewallet yang kakak gunakan hingga transaksi tersebut berhasil ya kak',
 
   '#depotanpabukti': 'baik kakak, silakan ditunggu saja saldonya hingga masuk ke akun, jika kakak tidak dapat mengirimkan bukti transfernya ya^^',
 
-  '#depowd': 'Mohon maaf kakak, setelah kami cek kakak belum melakukan permainan dan langsung mengajukan withdraw, silahkan lanjut bermain ya kakak, untuk ketetapan di situs kami wajib bermain 1x TO deposit = sesuai nominal deposit Anda terlebih dahulu kak 🙂 ',
+  '#depowd': 'setelah kami cek kakak belum melakukan permainan dan langsung mengajukan withdraw. Saldo akan kami kembalikan ke dompet utama, dan silakan dimainkan dulu kak. Untuk ketetapan di situs kami wajib bermain 1x TO deposit = sesuai nominal deposit Anda terlebih dahulu kak 🙂 ',
 
-  '#bukti': 'bisa dibantu kirimkan bukti transfernya kak? ^^  ',
+  '#bukti': 'tolong kirimkan bukti transfernya kak🙂  ',
 
-  '#buktidetail': 'dibantu kirimkan screenshoot bukti transfernya dan perlihatkan detail transaksi nya secara full yang menunjukkan waktu, tanggal, status transaksi, dan RRN/REF ya kakak ^^ ',
+  '#buktidetail': 'kirimkan screenshoot bukti transfernya dan perlihatkan detail transaksi-nya secara full yang menunjukkan waktu, tanggal, status transaksi, dan RRN/REF ya kak',
 
   '#buktidetailbni': `Bukti detail BNI
 -Riwayat
@@ -91,17 +91,17 @@ CARA LIHAT BUKTI TRANSFER QRIS MANDIRI:
 
   '#cek4': 'baik kakak permintaan kakak akan kami bantu cek terlebih dahulu ya ^^ ',
 
-  '#cekTO': 'untuk TO/TurnOver sudah terhitung otomatis oleh sistem ya kak^^ kami tidak dapat membantu mengecek TO karena tidak memiliki akses untuk hal tesebut🙏 ',
+  '#cekTO': 'tidak dapat cek TO/TurnOver karena sudah terhitung otomatis oleh sistem ya, kak ',
 
-  '#unlockpromo': 'untuk TO/TurnOver sudah terhitung otomatis oleh sistem ya kak^^ kami tidak dapat membantu mengecek TO karena tidak memiliki akses untuk hal tesebut🙏 ',
+  '#unlockpromo': 'semua promo Free Round/New Member akan terbuka secara otomatis jika sudah mencapai target TO/TurnOver dari promonya ya, kak ',
   
   '#unlockpromo2': 'kendala terkunci TO karena promo, sudah kami bantu follow up agar dilakukan pengecekan lebih lanjut. Silakan ditunggu dan cek secara berkala pada akun Anda ya kak',
 
-  '#unlocktidakbisa': 'mohon maaf kakak, kami memang tidak memiliki akses untuk unlock promo yang kakak claim ya kakak. Karena TO/TurnOvernya sudah terhitung otomatis ya kakak, dan akan ter-unlock secara otomatis juga ya kakak ^^ ',
+  '#unlocktidakbisa': 'mohon maaf kakak, kami memang tidak memiliki akses untuk unlock promo yang kakak claim ya kakak. Karena TO/TurnOvernya sudah terhitung otomatis ya kakak, dan akan ter-unlock secara otomatis juga ya kak ',
 
-  '#sskendala': 'tolong kirimkan screenshot/rekam layar kendala yang Anda alami kak :)', 
+  '#sskendala': 'tolong kirimkan screenshot/rekam layar kendala yang Anda alami kak🙂', 
 
-  '#ssriwayatpermainan': 'dibantu kirimkan screenshoot riwayat permainan/bettingannya yang ada di dalam game ya kak ',
+  '#ssriwayatpermainan': 'tolong kirimkan screenshoot riwayat permainan/bettingannya yang ada di dalam game ya kak ',
 
   '#riwayatcosmo': `Cara melihat riwayat/history permainan terakhir :
 
@@ -156,9 +156,9 @@ Untuk Pragmatic Play / PragmaticPlayPOP :
 Setelah mengikuti langkah-langkah di atas otomatis akan menampilkan riwayat taruhan
 yang sebelumnya sudah di pasang `,
 
-  '#resetbedanama': 'mohon maaf kak, kami tidak dapat membantu reset data rekening jika nama terupdate/terbarunya itu berbeda dengan nama yang terdaftar ya, kak ',
+  '#resetbedanama': 'tidak bisa reset data rekening jika nama terupdate/terbarunya itu berbeda dengan nama yang terdaftar ya, kak ',
 
-  '#resetbedatujuan': 'mohon maaf kak, kami tidak dapat membantu reset data rekening jika tujuan BANK terupdate/terbarunya itu berbeda dengan tujuan BANK yang terdaftar ya, kak ',
+  '#resetbedatujuan': 'tidak bisa reset data rekening jika tujuan BANK terupdate/terbarunya itu berbeda dengan tujuan BANK yang terdaftar ya, kak ',
 
   '#resetditolak': `reset ditolak, nomor __ sudah terdaftar pada ID __
 Saldo pada ID __ tidak dapat kami proses withdrawnya, akun sudah tidak dapat kami reset data rekeningnya, dan saldo hanya bisa dimainkan saja kak `,
@@ -167,13 +167,13 @@ Saldo pada ID __ tidak dapat kami proses withdrawnya, akun sudah tidak dapat kam
 
   '#resetditolak3': 'tidak ada saldo pada ID tersebut ya kak, tidak bisa kami reset data rekeningnya. Silakan membuat akun baru saja kak, menggunakan data rekening yang benar  🙂 ',
 
-  '#resetlimit': 'untuk kendala rekening ewallet limit, tidak bisa direset rekening ya, kak. Jadi, silahkan ditunggu hingga pergantian bulan agar limitnya tereset otomatis oleh pihak ewallet yang kakak gunakan ya kak 🙂 ',
+  '#resetlimit': 'kendala rekening ewallet limit, tidak bisa direset rekening ya, kak. Jadi, silahkan ditunggu hingga pergantian bulan agar limitnya tereset otomatis oleh pihak ewallet yang kakak gunakan ya kak 🙂 ',
 
   '#cancelwdgabisa': 'mohon maaf ya kak, tidak bisa untuk membatalkan withdrawnya 🙂 Silakan ditunggu saja proses withdrawnya selesai, dan saldonya masuk ke rekening yang sudah kakak daftarkan di situs kami ^^ ',
 
   '#cancelwdproses': 'baik kakak, mohon untuk ditunggu proses pembatalan/cancel withdrawnya ya 🙂 ',
 
-  '#kendala': `hallo kakak, selamat datang di website kami^^
+  '#kendala': `hallo kakak, selamat datang di website kami🙂
 bisa dibantu jelaskan kendalanya? Agar dapat kami bantu`,
   
   '#detail': 'jelaskan dengan detail kendala yang terjadi kak, agar kami bisa cek dan bantu kendalanya ya kak',
@@ -221,6 +221,7 @@ NOMOR REFF / RRN :
 RRN QRIS : 
 TUJUAN TRANSAKSI : 
 STATUS : Dalam pengecekan`,
+  
   '#donedepo': `Permintaan deposit kakak sudah kami bantu proseskan ya. Silahkan di cek kembali saldo di dompet utamanya.
 
 Mohon selalu check terlebih dahulu untuk nomor tujuan rekening deposit kami yang aktif sebelum melakukan transfer saldo ya kak, dikarnakan nomor tujuan rekening deposit bisa berubah sewaktu waktu^^ 
@@ -257,7 +258,7 @@ jangan lupa ajak teman-temannya bermain di situs kami ya kak🥰😍 Withdraw be
 Syarat minimal TurnOver sebesar 100.000,-
 Semakin besar total taruhan/TurnOver yang dimainkan, semakin besar pula total rollingan yang didapatkan.
 
-untuk rollingan silakan ditunggu saja sesuai informasi yang telah kami berikan ya kak, jika sudah memenuhi persyaratan mencapai TO/TurnOver minimal 100.000 pasti rollingan akan masuk secara otomatis ke akun kakak ^^`,
+untuk rollingan silakan ditunggu saja sesuai informasi yang telah kami berikan ya kak, jika sudah memenuhi persyaratan mencapai TO/TurnOver minimal 100.000 pasti rollingan akan masuk secara otomatis ke akunnya kak🙂`,
   
   '#rollingan2': 'untuk bonus rollingan silahkan ditunggu saja ya, karena sudah terhitung secara otomatis kak. Jika kakak sudah memenuhi syarat TO/TurnOver mingguan sebesar 100.000 yang sudah ditentukan, pasti untuk bonus rollingan akan masuk secara otomati ke dompet utama ya kak 🙂 ', 
   
@@ -267,7 +268,7 @@ untuk rollingan silakan ditunggu saja sesuai informasi yang telah kami berikan y
   
   '#rollingandelay2': 'kami informasikan untuk pembagian bonus Rollingan akan diundur ke hari Rabu paling lambat pukul 23:00 ya, kak 🙂 mohon maaf atas keterlambatan pembagian Rollingan yang seharusnya hari ini namun belum dibagikan sampai saat ini ya, kak🙏 ',
   
-  '#rollingangadapet': 'jika kakak tidak mendapatkan bonus rollingan hingga hari ini, berarti kakak belum memenuhi persyaratan minimal TO/TurnOver mingguan sebesar 100.000 ya kakak ^^ ',
+  '#rollingangadapet': 'jika kakak tidak mendapatkan bonus rollingan hingga hari ini, berarti kakak belum memenuhi persyaratan minimal TO/TurnOver mingguan sebesar 100.000 ya kakak ',
   
   '#rollingangadapet2': 'rollingan sudah dibagikan, jika Anda tidak mendapatkan bonus rollingan, berarti Anda tidak mencapai syarat minimal TO/TurnOver sebesar 100.000 pada minggu kemarin ya kak',
   
@@ -286,18 +287,18 @@ Cashback/Rollingan SportBook 1% dari total TO/TurnOver. Akan otomatis masuk seti
   
   '#qrisbcagagal': 'terkait kendala deposit QRIS transaksi gagal, namun saldo sudah terpotong. Silakan ditunggu dan cek secara berkala hingga saldonya kembali ke BCA yang Anda gunakan ya kak / menghubungi pihak Customer Service dari pihak BANK BCA yang Anda gunakan untuk menanyakan perkembangan transaksi yang telah kakak lakukan ya kak, terima kasih ^^ ', 
   
-  '#qriserror': 'Mohon maaf kakak, saat ini metode Auto BANK/QRIS sedang mengalami gangguan dan belum bisa dipastikan untuk estimasi nya 🙂 kami sarankan kakak untuk melakukan deposit melalui metode Transfer BANK yang ada di menu deposit kami ^^ ',
+  '#qriserror': 'untuk kendala tidak bisa deposit QRIS karena error, silakan deposit Transfer BANK terlebih dahulu ya kak🙂 ',
   
-  '#qrispastimasuk': 'untuk depositnya pasti saldo akan masuk ke akun kakak ya^^ Jika dalam 1 x 24 jam ke depan saldo belum masuk ke akun kakak, maka silakan untuk menghubungi kami, agar kami bantu follow up kendala depositnya kak 🙂 ',
+  '#qrispastimasuk': 'untuk depositnya pasti saldo akan masuk ke akun kakak ya. Jika dalam 1 x 24 jam ke depan saldo belum masuk ke akun kakak, maka silakan untuk menghubungi kami, agar kami bantu follow up kendala depositnya kak 🙂 ',
   
   '#qrispending1': `untuk deposit melalui QRIS itu akan masuk secara otomatis ya kak, jadi silahkan bersabar untuk menunggu dengan estimasi waktu 1-15 menit ke depan. Jika saldo belum juga masuk, maka silahkan kembali lagi untuk chat kami ya kak. 
 
-Terima kasih ^^r `,
+Terima kasih🙂 `,
   
-  '#qrispending2': `qris sedang mengalami sedikit gangguan dan delay mohon ditunggu beberapa saat dan di cek secara berkala yah kak^^
-saldo yang sudah di transferkan kami pastikan akan terproses jika sudah normal kembali^^
+  '#qrispending2': `qris sedang mengalami sedikit gangguan dan delay mohon ditunggu beberapa saat dan di cek secara berkala ya kak
+saldo yang sudah ditransferkan kami pastikan akan terproses jika sudah normal kembali🙂
 
-Terima kasih atas pengertian nya kak^^ `,
+Terima kasih atas pengertiannya kak`,
   
   '#qriseabankgagal': `transaksi gagal/tidak ditemukan pada merchant QRIS kami kak. Silakan ajukan refund ke pihak SEBANK dengan cara:
 
@@ -338,6 +339,8 @@ Silahkan ikuti langkah-langkah nya sesuai yang kami arahkan ya kak 🙏 `,
 - Klik “OK / YA”
 
 Silahkan menunggu karena withdraw akan di proses sesuai antrian, dan selamat atas kemenangannya 🙏🏻 `,
+
+  '#carawd2': `pindahkan dulu saldonya ke dompet utama, dengan cara kalibarsi. Kemudian silakan ajukan withdrawnya ya, kak`,
   
   '#caradepoqr': `CARA DEPOSIT AUTO BANK / QRIS ( DIPROSES SECARA OTOMATIS )
 
@@ -403,7 +406,7 @@ Next4D:
 -Masukan nominalnya, contoh 1 untuk bettingan 1.000, dan seterusnya kak
 -Klik Kirim `,
   
-  '#adalagi': 'ada lagi kendala yang bisa kami bantu kak? ^^ ',
+  '#adalagi': 'ada lagi kendala yang bisa kami bantu kak? 🙂 ',
   
   '#artiparlay': `-Mix Parlay adalah salah satu fitur dari permainan judi bola (sports) dengan menebak
 minimal 3 tim secara langsung.
@@ -417,19 +420,27 @@ dianggap kalah.
 Over/Under, 1x2, Tebak skor, Ganjil Genap, Total Skor, Gol pertama / terakhir). 
 -Berlaku untuk permainan yang sudah berjalan ataupun babak pertama saja. `,
   
-  '#baca': 'Mohon maaf kak, jika kaka tidak membaca pesan kami terlebih dahulu, maka kakak tidak akan mengerti, Mohon di baca dan di pahami pesan di atas ya kak😊 ',
+  '#baca': 'jika kaka tidak membaca pesan kami terlebih dahulu, maka kakak tidak akan mengerti. Mohon dibaca dan dipahami pesan di atas ya kak😊 ',
   
-  '#baca2': 'silahkan dibaca dan dipahami yang sudah kami jelaskan ya kak^^ ',
+  '#baca2': 'silahkan dibaca dan dipahami yang sudah kami jelaskan ya kak🙂',
   
-  '#baca3': 'mohon dibaca kembali penjelasan yang telah kami berikan sebelumnya ya, kak ^^ ',
+  '#baca3': 'sialakan dibaca kembali penjelasan yang telah kami berikan sebelumnya ya, kak',
   
-  '#baca4': 'silahkan dibaca terlebih dahulu dan dipahami informasi yang  kami berikan di atas ya kak ^^ ',
+  '#baca4': 'silahkan dibaca terlebih dahulu dan dipahami informasi yang  kami berikan di atas ya kak',
+
+  '#baca5': 'biasakan diri Anda untuk membaca dan memahami terlebih dahulu penjelasan yang kami sampaikan kak. Tolong jangan malas membaca ya, kak',
   
   '#bacasyaratreset': 'biasakan untuk membaca informasi yang kami berikan hingga selesai terlebih dahulu, lalu dipahami, kemudian difikirkan apakah sudah memenuhi persyaratan / belum kak. Jangan malas untuk membaca ya kak 🙂 ',
   
-  '#beritadepo': 'Kami tidak pernah menyarankan kakak untuk transfer menggunakan keterangan (berita transfer) ya kak, untuk kali ini akan kami bantu proseskan depositnya. Tapi, jika ke depannya kakak masih transfer menggunakan keterangan maka deposit akan kami hanguskan  dan user ID anda akan di-banned, mohon untuk tidak melanggar dan terima kasih atas pengertiannya ^^ ',
+  '#beritadepo': 'Kami tidak pernah menyarankan kakak untuk transfer menggunakan keterangan (berita transfer) ya kak, untuk kali ini akan kami bantu proseskan depositnya. Tapi, jika ke depannya kakak masih transfer menggunakan keterangan maka deposit akan kami hanguskan  dan user ID anda akan di-banned, mohon untuk tidak melanggar dan terima kasih atas pengertiannya',
   
-  '#beritadepo2': 'setelah kami cek Anda menggunakan kode berita pada transfer tersebut ya kak. Kami sangat melarang transfer deposit menggunakan kode berita kak. Deposit belum dapat langsung kami proses sekarang dan masih dalam pengecekan ya kak, untuk ke depannya silakan lakukan deposit melalui AUTO BANK/QRIS yang ada di menu deposit kami ya kak :)',
+  '#beritadepo2': 'setelah kami cek Anda menggunakan kode berita pada transfer tersebut ya kak. Kami sangat melarang transfer deposit menggunakan kode berita kak. Deposit belum dapat langsung kami proses sekarang dan masih dalam pengecekan ya kak, untuk ke depannya silakan lakukan deposit melalui AUTO BANK/QRIS yang ada di menu deposit kami ya kak🙂',
+
+  '#beritadepo3': 'untuk deposit beda nama dan menggunakan kode berita tidak dapat kami proses, dan saldo kami anggap hangus. Ini sudah peraturan kami. Ke depannya silakan deposit AUTO BANK/QRIS saja yang bisa beda nama dan lebih cepat terprosesnya. Terima kasih kak',
+
+  '#beritadepo4': 'mohon maaf depositnya memang tidak bisa kami proses karena berbeda nama rekening serta mengisi kode berita ya kak. Ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak🙂',
+
+  '#beritadepo5': 'tetap tidak bisa kami proses depositnya karena Anda transfer dari beda nama rekening dan mengisi kode berita ya kak ^^ ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak🙂',
   
   '#kodeunik': `jika ingin diproses dan dicek dengan cepat depositnya, biasakan transfer sesuai nominal yang muncul pada formular deposit ya, kak 🙂
 Contoh: jika yang muncul 50.058 maka transfer juga sesuai nominal tersebut kak `,
@@ -443,12 +454,13 @@ Contoh: jika yang muncul 50.058 maka transfer juga sesuai nominal tersebut kak `
 -Klik Deposit
 -Nanti akan muncul nomor rekening deposit di website kami ya kak
 
-Jangan lupa menyertakan kode unik saat melakukan transfer depositnya ya kak^^ 
+Jangan lupa menyertakan kode unik saat melakukan transfer depositnya ya kak
 Contoh kode unik :
 Jika tertera di form deposit 50.012
-kakak harus transfer 50.012 juga kakak, bukan hanya 50.000 saja ^^ .
+kakak harus transfer 50.012 juga kakak, bukan hanya 50.000 saja 🙂.
 
 Terima kasih 🙏🏻 `,
+  
   '#norekgakedaftar': 'nomor rekening yang kakak berikan tidak terdaftar di situs kami kak. Tolong berikan nomor rekening yang benarnya ya, kak 🙂 ',
   
   '#norekbaru': 'tolong kirimkan nomor rekening BANK/EWALLET terbarunya, agar dapat kami cek terlebih dahulu kak 🙂 ',
@@ -486,25 +498,25 @@ silakan dicoba, dan pastikan juga jaringan yang Anda gunakan itu stabil serta la
 - Lalu ke "Riwayat VIP Yang Ditukarkan"
 - Nanti akan muncul bonus EXP VIP yang sudah otomatis masuk dan terhitung ke dalam EXP VIP Anda kak. Contohnya seperti ini kak: https://prnt.sc/Jf-_7nadaP9K `,
   
-  '#NLC': 'Baik kakak, disini kami cek kakak mengambil Promosi Spin Gratis No Limit City ya kak. Silakan bermain di provider No Limit CIty untuk menyelesaikan Promo/TurnOver yang kaka ambil, dan jika sudah selesai, maka TurnOver-nya akan terbuka secara otomatis ^^ ',
+  '#NLC': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis No Limit City ya kak. Silakan bermain di provider No Limit CIty dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
   
-  '#PP': 'Baik kakak, di sini kami cek kaka mengambil Promosi Spin Gratis PP ya ka. Silakan bermain di Provider Pragmatic Play ya kak untuk menyelesaikan Promo/TurnOver yang kaka ambil, dan jika sudah selesai maka TurnOver-nya akan terbuka secara otomatis ^^  ',
+  '#PP': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Pragmatic Play ya kak. Silakan bermain di provider Pragmatic Play dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak  ',
   
-  '#FATPANDA': 'Baik bosku, di sini kami cek boskumengambil Promosi Spin Gratis PRAGMATIC PLAY POP ya bosku. Silakan bermain di provider PRAGMATIC PLAY POP untuk menyelesaikan Promo/TurnOver yang kakak ambil, dan jika sudah selesai, maka TurnOver-nya akan terbuka secara otomatis ^^ ',
+  '#FATPANDA': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Pragmatic Play POP ya kak. Silakan bermain di provider Pragmatic Play POP dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
   
-  '#PG': 'Baik kakak, di sini kami cek kaka mengambil Promosi Spin Gratis PG Soft ya ka. Silakan bermain di Provider PG Soft ya kak untuk menyelesaikan Promo/TurnOver yang kaka ambil, dan jika sudah selesai maka TurnOver-nya akan terbuka secara otomatis ^^   ',
+  '#PG': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis PG Soft ya kak. Silakan bermain di provider PG Soft dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak   ',
   
-  '#COSMO': 'Baik kakak, di sini kami cek kaka mengambil Promosi Spin Gratis PG Soft ya ka. Silakan bermain di Provider Cosmo Play ya kak untuk menyelesaikan Promo/TurnOver yang kaka ambil, dan jika sudah selesai maka TurnOver-nya akan terbuka secara otomatis ^^ ',
+  '#COSMO': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Cosmo Play ya kak. Silakan bermain di provider Cosmo Play dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
   
-  '#donepromo': 'promo yang kakak claim sudah ter-unlock ya kak, silahkan re-login/log out lalu login kembali ya kak ^^ ',
+  '#donepromo': 'promo yang kakak claim sudah ter-unlock ya kak, silakan re-login/log out lalu login kembali ya kak🙂 ',
   
   '#edc': 'Jika kaka deposit melalui mesin EDC/WBNK maka kami akan proses setelah 1x24 jam ya ka. Silakan kembali lagi setelah 1x24 jam, dengan mengirimkan kembali screenshot bukti transfernya ya kak 🙂 ',
   
   '#estimasi': 'kami belum bisa memastikan untuk estimasinya kak, silakan ditunggu dan cek secara berkala untuk dapat mengetahui jika sudah normal kembali ya kak',
   
-  '#estimasi2': 'untuk estimasi waktunya belum dapat kami pastikan ya kak, silahkan ditunggu saja dan dicek secara berkala ^^ ',
+  '#estimasi2': 'untuk estimasi waktunya belum dapat kami pastikan ya kak, silahkan ditunggu saja dan dicek secara berkala🙂 ',
   
-  '#estimasireset': 'mohon ditunggu ya kak, selama proses reset akun jangan dimainkan saldonya kak. Estimasi peresetan akun sekitar 30 menit / lebih daripada itu ya kak, mohon ditunggu kabar terbaru dari kami / kakak bisa menghubungi HUMAS kami di Whatsapp / Telegram untuk mengetahui proses reset akun yang sedang berlangsung 🙂 ',
+  '#estimasireset': 'mohon ditunggu ya kak, selama proses reset akun jangan dimainkan saldonya kak. Estimasi peresetan akun sekitar 10 menit / lebih daripada itu ya kak, mohon ditunggu kabar terbaru dari kami / kakak bisa menghubungi HUMAS kami di Whatsapp / Telegram untuk mengetahui proses reset akun yang sedang berlangsung 🙂 ',
   
   '#akunterbatas': `jika akun kakak dibatasi itu karena kakak memasukkan ID/PASSWORD/CAPTCHA yang tidak sesuai secara terus-menerus ya kak 🙂
 silahkan diingat kembali ID/PASSWORD yang kakak gunakan, dan masukan CAPTCHA yang muncul dengan benar setelah 24 jam ke depan  kak `,
@@ -516,9 +528,9 @@ Letaknya ada di sini kak: https://prnt.sc/A1EE_g3C10x6 `,
   
   '#followup2': 'mohon bersabar menunggu ya kak, karena memang masih dalam proses pengecekan lebih lanjut',
   
-  '#followup3': 'mohon maaf atas keterlambatannya ya kak, namun hingga saat ini memang masih dalam proses pengecekan kak ',
+  '#followup3': 'untuk kendalanya sudah kami follow up kembali, untuk dilakukan pengecekan kembali ya kak. Akan kami pastikan kendalanya terselesaikan kak ',
   
-  '#followup4': 'baik kakak, untuk kendala tersebut masih dalam proses pengecekan kembali ya kak ^^ mohon maaf atas keterlambatannya kak, akan kami follow up kembali hingga kendalanya terselesaikan ya kak 🙂 ',
+  '#followup4': 'baik kakak, untuk kendala tersebut masih dalam proses pengecekan kembali ya kak. Mohon maaf atas keterlambatannya kak, akan kami follow up kembali hingga kendalanya terselesaikan ya kak 🙂 ',
   
   '#maafkendala': 'mohon maaf atas ketidaknyamanannya dan kendala yang terjadi kak 🙏😊 ',
   
@@ -526,12 +538,19 @@ Letaknya ada di sini kak: https://prnt.sc/A1EE_g3C10x6 `,
   
   '#followuptanpabukti': 'silahkan ditunggu saja hingga saldo masuk, karena kami tidak dapat membantu follow up jika tidak ada bukti transaksi secara detail ya kak, terima kasih 🙂 ',
   
-  '#capca': `silakan masukkan captcha yang tersedia untuk validasi pendaftaran dengan mengikuti angka, huruf besar/kecil yang muncul. Jika salah, tekan refresh di sebelah captcha untuk mengganti captcha yang baru dan masukkan kembali dengan benar.
+  '#capca': `-masukan captcha yang muncul dengan benar
+
+-perhatikan besar kecilnya huruf yang muncul
+
+-perhatikan juga nomor yang muncul
+
+-jika masih salah, tekan refresh di sebelah captcha untuk mengganti captcha yang baru dan masukkan kembali dengan benar
+
 Selamat mencoba, semoga berhasil kak🙏🏻😊 `,
   
-  '#tambahrek': 'tidak bisa ya kak, 1 akun hanya 1 nomor rekening BANK/Ewallet saja kak ^^ ',
+  '#tambahrek': 'tidak bisa untuk menambahkan rekening ya kak, 1 akun hanya 1 data rekening BANK/Ewallet saja kak😊 ',
   
-  '#ewalletprem': 'silakan dipremiumkan terlebih dahulu ewallet yang Anda gunakan ya kak, agar mendapatkan limit bulanan yang lebih besar daripada ewallet yang belum premium ^^ ',
+  '#ewalletprem': 'silakan dipremiumkan terlebih dahulu ewallet yang Anda gunakan ya kak, agar mendapatkan limit bulanan yang lebih besar daripada ewallet yang belum premium 😊',
   
   '#bahas': 'mohon maaf kakak kami tidak mengerti apa yang kakak maksud 😊 ',
   
@@ -539,11 +558,11 @@ Selamat mencoba, semoga berhasil kak🙏🏻😊 `,
   
   '#bahas3': 'mohon gunakan kosakata dan tatanan huruf yang benar agar dapat dimengerti kak ^^ ',
   
-  '#wdantri1': 'Untuk proses withdraw sedang dalam antrian ya kakak, silahkan untuk ditunggu dan dicek secara berkala pada rekening E-WALLET / BANK yang kakak gunakan ya ^^',
+  '#wdantri1': 'Untuk proses withdraw sedang dalam antrian ya kakak, silahkan untuk ditunggu dan dicek secara berkala pada rekening E-WALLET / BANK yang kakak gunakan ya 😊',
   
   '#wdantri2': 'semua akan kami proses sesuai antrian ya kakak, silahkan untuk ditunggu saja. Terima kasih kak :)',
   
-  '#wdantri3': 'Baik kakak, mohon kesabarannya untuk menugggu ya kak. Semua kami proses sesuai dengan antrian ya kak, biasakan untuk menunggu beberapa saat dahulu ya kakak ^^ Terimakasih 😊🙏',
+  '#wdantri3': 'Baik kakak, mohon kesabarannya untuk menugggu ya kak. Segera kami proses sesuai dengan antrian ya kak, silakan ditunggu hingga status withdraw sukses dan saldo masuk ke rekeningnya. Terimakasih 😊🙏',
   
   '#wdantri4': 'kami informasikan untuk saat ini proses withdraw kami sedang sangat-sangat ramai&padat ya kak🙏 namun semua withdraw juga sedang dalam proses sesuai antrian ya kak🥰 kami mohon kerjasama dan kesabarannya menunggu proses withdrawnya hingga sukses ya kak🥰 withdraw berapapun pasti kami bayar💸💸💸',
   
@@ -551,7 +570,7 @@ Selamat mencoba, semoga berhasil kak🙏🏻😊 `,
   
   '#wddone': `withdraw Anda sudah sukses dan berhasil kami proses ya kak🥰 silakan dicek & refresh pada EWALLET/M-Banking yang Anda gunakan kak😉
 
-Salam Sensational & Terima Kasih ^^`,
+jangan lupa ajak teman-temannya bermain di situs kami ya kak🥰😍 Withdraw berapapun pasti dibayar💸💸💸`,
   
   '#wdcutoff': `Mohon maaf kakak, saat ini Withdraw BANK tujuan BRI & MANDIRI sedang memasuki waktu Cut Off/jam offline transaksi antar BANK dari pihak BANK terkait. Estimasi waktu pukul 04.00 WIB akan normal kembali ya, kak :) Jika sudah melewati jam cut off/offline maka transaksi kakak akan segera kami proses.
 Terima kasih atas pengertiannya, kak. 🙏🏻`,
@@ -576,7 +595,7 @@ Silahkan kakak bisa pilih salah satu metode deposit yang tertera di menu Form De
   
   '#kasar': 'sebaiknya gunakan kata yang pantas dan baik yah kaka. karena setiap kata yang terucap itu adalah doa. coba kaka berkata yang baik. semoga saja kaka kedepannya akan mendapat kemenangan yang luar biasa yah kak. ',
 
-  '#kasar2': 'Kami mohon kerja samanya ya kakak untuk tidak menggunakan kata-kata kasar atau tidak pantas sehingga kami dapat memberikan pelayanan terbaik untuk kaka🙏🙏 ',
+  '#kasar2': 'Kami mohon kerja samanya ya kakak untuk tidak menggunakan kata-kata kasar atau tidak pantas sehingga kami dapat memberikan pelayanan terbaik untuk Anda kak ',
 
   '#kasar3': 'Kami menyarankan dan mohon kerja sama kakak untuk tidak menggunakan kata-kata kasar atau tidak pantas, sehingga kami dapat memberikan pelayanan terbaik untuk Anda ya, kak 😊 ',
 
@@ -697,12 +716,6 @@ Namun, apabila email yang terhubung dengan ID akun sudah tidak aktif atau Anda j
 Link Pusat Reset Password:
 
 https://widget.customersupportdesk.ai/chat?workspaceId=ZDdlZjE1MDYtYmZmMy00MGYxLTg4MTctYTZhODQ4MjQ1YTk1LjAxYTAyM2YwLTBmMzUtNzc2ZS05ZTFhLTQ4NWYwZWFjMmZhYw`,
-
-  '#berita1': 'untuk kendala Anda deposit beda nama dan menggunakan kode berita tidak dapat kami proses, dan saldo kami anggap hangus. Ini sudah peraturan kami. Ke depannya silakan deposit AUTO BANK/QRIS saja yang bisa beda nama dan lebih cepat terprosesnya. Terima kasih kak',
-
-  '#berita2': 'mohon maaf depositnya memang tidak bisa kami proses karena berbeda nama rekening serta mengisi kode berita ya kak ^^ ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak :)',
-
-  '#berita3': 'tetap tidak bisa kami proses depositnya karena Anda transfer dari beda nama rekening dan mengisi kode berita ya kak ^^ ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak :)',
 
   '#ssrek': 'silakan kirimkan screenshot yang menampilkan nama & nomor rekening BANK/Ewallet pada apikasi BANK/Ewallet-nya kak',
 

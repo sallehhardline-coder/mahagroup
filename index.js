@@ -355,7 +355,7 @@ Silahkan menunggu karena withdraw akan di proses sesuai antrian, dan selamat ata
   '#caradepo': `CARA DEPOSIT TRANSFER BANK 
 
 1. Silakan pilih metode deposit Transfer Bank
-2. Lalu pilih tujuan BANK yang ingin ditransfer (BCA/BNI)
+2. Lalu pilih tujuan BANK yang ingin ditransfer
 3. Isi nominal depositnya, kemudian klik "Deposit"
 4. Setelah mengisi nominal lalu klik "Deposit" akan muncul nomor rekening tujuan kami, nominal deposit beserta 2 angka kode unik
 5. Terakhir silahkan transfer deposit sesuai dengan kode unik yang tertera pada form deposit
@@ -498,15 +498,15 @@ silakan dicoba, dan pastikan juga jaringan yang Anda gunakan itu stabil serta la
 - Lalu ke "Riwayat VIP Yang Ditukarkan"
 - Nanti akan muncul bonus EXP VIP yang sudah otomatis masuk dan terhitung ke dalam EXP VIP Anda kak. Contohnya seperti ini kak: https://prnt.sc/Jf-_7nadaP9K `,
   
-  '#NLC': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis No Limit City ya kak. Silakan bermain di provider No Limit CIty dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
+  '#NLC': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis No Limit City ya kak. Silakan bermain di provider No Limit CIty pada bett 800 dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
   
-  '#PP': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Pragmatic Play ya kak. Silakan bermain di provider Pragmatic Play dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak  ',
+  '#PP': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Pragmatic Play ya kak. Silakan bermain di provider Pragmatic Play pada bett 800 dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak  ',
   
-  '#FATPANDA': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Pragmatic Play POP ya kak. Silakan bermain di provider Pragmatic Play POP dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
+  '#FATPANDA': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Pragmatic Play POP ya kak. Silakan bermain di provider Pragmatic Play POP pada bett 800 dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
   
-  '#PG': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis PG Soft ya kak. Silakan bermain di provider PG Soft dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak   ',
+  '#PG': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis PG Soft ya kak. Silakan bermain di provider PG Soft pada bett 800 dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak   ',
   
-  '#COSMO': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Cosmo Play ya kak. Silakan bermain di provider Cosmo Play dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
+  '#COSMO': 'setelah kami cek, Anda  mengambil Promosi Spin Gratis Cosmo Play ya kak. Silakan bermain di provider Cosmo Play pada bett 800 dan selesaikan TO/TurnOver dari promosi yang Anda ambil kak ',
   
   '#donepromo': 'promo yang kakak claim sudah ter-unlock ya kak, silakan re-login/log out lalu login kembali ya kak🙂 ',
   
@@ -698,7 +698,7 @@ CQ9 Slot`,
   '#alasanreset': 'bisa berikan alasan mengapa ingin mengubah data rekening withdrawnya kak? 🙂 ',
 
   '#refferal': `Bonus referral dibagikan setiap hari Selasa - Rabu paling lambat pukul 23:00 WIB.
-minimal memiliki 10 member aktif dalam satu minggu ya, dan TO minimal -2,5 juta  dalam 1 minggu ya kak^^`,
+minimal memiliki 5 member aktif dalam 1 minggu, dan TO minimal -2,5 juta  dalam 1 minggu ya kak`,
 
   '#saldogacukup': `silahkan kakak tekan icon refresh yang berada di samping kanan saldonya ya kak ^^
 Contohnya seperti ini ya kak: https://prnt.sc/t7OErtlY0yGH`,

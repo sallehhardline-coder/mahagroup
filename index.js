@@ -103,7 +103,7 @@ CARA LIHAT BUKTI TRANSFER QRIS MANDIRI:
 
   '#sskendala': 'tolong kirimkan screenshot/rekam layar kendala yang Anda alami kak🙂', 
 
-  '#ssriwayatpermainan': 'tolong kirimkan screenshoot riwayat permainan/bettingannya yang ada di dalam game ya kak ',
+  '#ssriwayat': 'tolong kirimkan screenshoot riwayat permainan/bettingannya yang ada di dalam game ya kak ',
 
   '#riwayatcosmo': `Cara melihat riwayat/history permainan terakhir :
 

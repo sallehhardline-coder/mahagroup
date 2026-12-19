@@ -32,6 +32,8 @@ const responses = {
 
   '#depobedabank': 'bisa ya kak, silahkan transfer sesuai nominal yang muncul pada form deposit🙂 ',
 
+  '#depobedanama': 'untuk deposit beda nama dan menggunakan kode berita tidak dapat kami proses, dan saldo kami anggap hangus. Ke depannya silakan deposit AUTO BANK/QRIS saja yang bisa beda nama dan lebih cepat terprosesnya. Terima kasih kak',
+
   '#depomasihproses': 'untuk bukti transfer yang masih dalam keterangan "Pembayaran Diproses / Transaksi sedang diproses / Pembayaran Tertunda" mohon ditunggu dan dicek secara berkala pada M-Banking/Ewallet yang kakak gunakan hingga transaksi tersebut berhasil ya kak',
 
   '#depotanpabukti': 'baik kakak, silakan ditunggu saja saldonya hingga masuk ke akun, jika kakak tidak dapat mengirimkan bukti transfernya ya^^',
@@ -40,7 +42,7 @@ const responses = {
 
   '#bukti': 'tolong kirimkan bukti transfernya kak🙂  ',
 
-  '#buktidetail': 'kirimkan screenshoot bukti transfernya dan perlihatkan detail transaksi-nya secara full yang menunjukkan waktu, tanggal, status transaksi, dan RRN/REF ya kak',
+  '#buktiqris': 'kirimkan screenshoot bukti transfernya dan perlihatkan detail transaksi-nya secara full yang menunjukkan waktu, tanggal, status transaksi, dan RRN/REF ya kak',
 
   '#buktidetailbni': `Bukti detail BNI
 -Riwayat
@@ -436,11 +438,9 @@ Over/Under, 1x2, Tebak skor, Ganjil Genap, Total Skor, Gol pertama / terakhir).
   
   '#beritadepo2': 'setelah kami cek Anda menggunakan kode berita pada transfer tersebut ya kak. Kami sangat melarang transfer deposit menggunakan kode berita kak. Deposit belum dapat langsung kami proses sekarang dan masih dalam pengecekan ya kak, untuk ke depannya silakan lakukan deposit melalui AUTO BANK/QRIS yang ada di menu deposit kami ya kak🙂',
 
-  '#beritadepo3': 'untuk deposit beda nama dan menggunakan kode berita tidak dapat kami proses, dan saldo kami anggap hangus. Ini sudah peraturan kami. Ke depannya silakan deposit AUTO BANK/QRIS saja yang bisa beda nama dan lebih cepat terprosesnya. Terima kasih kak',
+  '#beritadepo3': 'mohon maaf depositnya memang tidak bisa kami proses karena berbeda nama rekening serta mengisi kode berita ya kak. Ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak🙂',
 
-  '#beritadepo4': 'mohon maaf depositnya memang tidak bisa kami proses karena berbeda nama rekening serta mengisi kode berita ya kak. Ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak🙂',
-
-  '#beritadepo5': 'tetap tidak bisa kami proses depositnya karena Anda transfer dari beda nama rekening dan mengisi kode berita ya kak ^^ ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak🙂',
+  '#beritadepo4': 'tetap tidak bisa kami proses depositnya karena Anda transfer dari beda nama rekening dan mengisi kode berita ya kak ^^ ke depannya deposit AUTO BANK / QRIS saja yang lebih cepat dan bisa dari beda nama rekening ya kak🙂',
   
   '#kodeunik': `jika ingin diproses dan dicek dengan cepat depositnya, biasakan transfer sesuai nominal yang muncul pada formular deposit ya, kak 🙂
 Contoh: jika yang muncul 50.058 maka transfer juga sesuai nominal tersebut kak `,

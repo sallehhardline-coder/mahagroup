@@ -52,7 +52,7 @@ const responses = {
 -Klik selanjutnya 
 lalu cari mutasi yang di tujukan ke kami ya kakak `,
 
-  '#buktiqrisbca': `cara lihat bukti transfer via QRIS pada M-Banking BCA:
+  '#buktiQRbca': `cara lihat bukti transfer via QRIS pada M-Banking BCA:
 
 -klik icon QRIS pada M-Banking BCA
 -pergi ke INBOX
@@ -60,7 +60,7 @@ lalu cari mutasi yang di tujukan ke kami ya kakak `,
 
 silahkan dicoba dan kami tunggu bukti transfer detailnya kak ^^ `,
 
-  '#buktiqrisbri': `Melalui Aplikasi BRImo 
+  '#buktiQRbri': `Melalui Aplikasi BRImo 
 
 -Buka aplikasi BRImo: dan lakukan login menggunakan username/password atau fingerprint. 
 
@@ -68,7 +68,7 @@ silahkan dicoba dan kami tunggu bukti transfer detailnya kak ^^ `,
  
 -Pilih bukti transfer: yang ingin Anda lihat dan lakukan tangkapan layar (screenshot) untuk menyimpannya. `,
 
-  '#buktiqrismandiri': `Berikut langkah-langkah lengkapnya:
+  '#buktiQRmandiri': `Berikut langkah-langkah lengkapnya:
 
 -Buka aplikasi Livin' by Mandiri: Login dengan username dan PIN Anda. 
 -Pilih "QR Terima Transfer": Anda akan menemukan fitur ini di halaman beranda aplikasi. 
@@ -300,6 +300,8 @@ Cashback/Rollingan SportBook 1% dari total TO/TurnOver. Akan otomatis masuk seti
   '#qrispending1': `untuk deposit melalui QRIS itu akan masuk secara otomatis ya kak, jadi silahkan bersabar untuk menunggu dengan estimasi waktu 1-15 menit ke depan. Jika saldo belum juga masuk, maka silahkan kembali lagi untuk chat kami ya kak. 
 
 Terima kasih🙂 `,
+
+  '#qrisgagal': 'transaksi gagal/tidak ditemukan pada merchant QRIS kami kak. Silakan ajukan refund ke pihak BANK/EWALLET yang Anda gunakan untuk transaksi QRIS tersebut kak',
   
   '#qrispending2': `qris sedang mengalami sedikit gangguan dan delay mohon ditunggu beberapa saat dan di cek secara berkala ya kak
 saldo yang sudah ditransferkan kami pastikan akan terproses jika sudah normal kembali🙂
@@ -346,7 +348,7 @@ Silahkan ikuti langkah-langkah nya sesuai yang kami arahkan ya kak 🙏 `,
 
 Silahkan menunggu karena withdraw akan di proses sesuai antrian, dan selamat atas kemenangannya 🙏🏻 `,
 
-  '#carawd2': `pindahkan dulu saldonya ke dompet utama, dengan cara kalibarsi. Kemudian silakan ajukan withdrawnya ya, kak`,
+  '#carawd2': `pindahkan dulu saldonya ke dompet utama, dengan cara kalibrasi. Kemudian silakan ajukan withdrawnya ya, kak`,
   
   '#caradepoqr': `CARA DEPOSIT AUTO BANK / QRIS ( DIPROSES SECARA OTOMATIS )
 
@@ -379,6 +381,8 @@ Cara claim Bonus :
 - Klik banner bonus FREE ROUND 5X yang diinginkan
 - Masukkan nominal deposit sesuai yang diinginkan (Minimal 20.000 & 100.000) lalu SUBMIT
 - Wajib transfer nominal sesuai dengan kode unik yang tertera di formulir deposit. `,
+
+  '#freeround2': 'bonus 5x Free Spin sudah terhitung otomatis dari spin 1-5 sejak Anda masuk dan memainkan game dari promosi yang Anda claim, kak',
   
   '#artifreeround': `Bonus Free Round 5x adalah bonus yang di berikan dalam bentuk GRATIS 5x bett / spin di
 Bett 800 ( BUKAN FREE SPIN / SCATTER) dan hanya berlaku di provider tertentu yang
@@ -402,6 +406,7 @@ Lotwin:
 -Masukan kombinasi angka pada kolom yang tersedia
 -Masukan nominalnya, contoh 1 untuk bettingan 1.000, dan seterusnya kak
 -Klik Submit`,
+  
   '#tutortogelnext4d': `cara memasang togel di provider Next4D
 
 Next4D:
@@ -516,7 +521,7 @@ silakan dicoba, dan pastikan juga jaringan yang Anda gunakan itu stabil serta la
   
   '#edc': 'Jika kaka deposit melalui mesin EDC/WBNK maka kami akan proses setelah 1x24 jam ya ka. Silakan kembali lagi setelah 1x24 jam, dengan mengirimkan kembali screenshot bukti transfernya ya kak 🙂 ',
   
-  '#estimasi': 'kami belum bisa memastikan untuk estimasinya kak, silakan ditunggu dan cek secara berkala untuk dapat mengetahui jika sudah normal kembali ya kak',
+  '#estimasi1': 'kami belum bisa memastikan untuk estimasinya kak, silakan ditunggu dan cek secara berkala untuk dapat mengetahui jika sudah normal kembali ya kak',
   
   '#estimasi2': 'untuk estimasi waktunya belum dapat kami pastikan ya kak, silahkan ditunggu saja dan dicek secara berkala🙂 ',
   
@@ -528,7 +533,7 @@ silahkan diingat kembali ID/PASSWORD yang kakak gunakan, dan masukan CAPTCHA yan
   '#daftarbaru': `untuk membuat/mendaftarkan akun baru, kakak bisa pergi ke menu "Daftar" ya kak 🙂
 Letaknya ada di sini kak: https://prnt.sc/A1EE_g3C10x6 `,
   
-  '#followup': 'untuk kendala tersebut sudah kami bantu follow up ya kak, mohon bersbar menunggu dalam 1x24 jam ke depan dan dicek secara berkala kak ',
+  '#followup1': 'untuk kendala tersebut sudah kami bantu follow up ya kak, mohon bersbar menunggu dalam 1x24 jam ke depan dan dicek secara berkala kak ',
   
   '#followup2': 'mohon bersabar menunggu ya kak, karena memang masih dalam proses pengecekan lebih lanjut',
   
@@ -585,7 +590,7 @@ Terima kasih atas pengertiannya, kak. 🙏🏻`,
 Kami mohon kesabarannya dan menunggu untuk proses Withdraw nya ya, kak ^^`,
   
   '#mindepowd': `Untuk Deposit & Minimal Deposit ada 2 Metode pilihan :
-- Auto Bank
+- Auto Bank/QRIS
 - Transfer Bank
 
 Syarat & Ketentuan
@@ -593,9 +598,7 @@ Syarat & Ketentuan
 - Untuk tujuan Deposit TRANSFER BANK minimal Deposit 20.000
 
 Untuk penarikan/withdraw
-- Minimal saldo yang bisa diwithdraw sebesar 10.000
-
-Silahkan kakak bisa pilih salah satu metode deposit yang tertera di menu Form Deposit :)`,
+- Minimal saldo yang bisa diwithdraw sebesar 10.000`,
   
   '#kasar': 'sebaiknya gunakan kata yang pantas dan baik yah kaka. karena setiap kata yang terucap itu adalah doa. coba kaka berkata yang baik. semoga saja kaka kedepannya akan mendapat kemenangan yang luar biasa yah kak. ',
 
@@ -697,8 +700,6 @@ CQ9 Slot`,
 
   '#wdcekmutasi': 'untuk kendala withdraw pada ID tersebut, setelah kami cek bahwa withdraw tersebut sudah kami transfer namun terjadi kegagalan dari pihak BANK/Ewallet terkait yang kakak gunakan ya kak, dan untuk saldo pada BANK Withdraw kami telah terpotong meskipun transaksinya gagal ya kak. Mohon ditunggu dalam 1 x 24 jam ke depan (estimasi Waktu paling cepat) atau dalam 7 x 24 jam ke depan (estimasi Waktu paling lambatnya) ',
 
-  '#qrisgagal': 'transaksi gagal/tidak ditemukan pada merchant QRIS kami, silakan ajukan refund ke pihak BANK/Ewallet yang Anda gunakan dengan cara menghubungi Customer Service pada aplikasi BANK/Ewallet yang Anda gunakan ya kak :) ',
-
   '#alasanreset': 'bisa berikan alasan mengapa ingin mengubah data rekening withdrawnya kak? 🙂 ',
 
   '#refferal': `Bonus referral dibagikan setiap hari Selasa - Rabu paling lambat pukul 23:00 WIB.
@@ -723,7 +724,10 @@ https://widget.customersupportdesk.ai/chat?workspaceId=ZDdlZjE1MDYtYmZmMy00MGYxL
 
   '#ssrek': 'silakan kirimkan screenshot yang menampilkan nama & nomor rekening BANK/Ewallet pada apikasi BANK/Ewallet-nya kak',
 
-  '#sskendala': 'tolong kirimkan screenshot/rekam layar kendala yang Anda alami kak', 
+  '#cancelqr': `silakan tekan "Batal" pada halaman deposit QRISnya kak 🙂
+Contohnya seperti ini kak: https://prnt.sc/wTRiAAMr8_76`,
+
+  '#namapengirim': 'tolong sebutkan nama pengirimnya, agar dapat kami cek kak',
 
 
 };

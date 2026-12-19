@@ -247,9 +247,13 @@ https://prnt.sc/HeeIdXsTdm4L (Tampilan Versi Dekstop / WEB)
 - Silakan diisi data rekening yang benar dan sesuai format reset yang sudah diisi sebelumnya, dan pastikan tidak ada kesalahan dalam pengisian data rekening kak
 - Jika sudah mengisi data rekening bisa ajukan kembali WD nya yah kaka ^^ `,
   
-  '#doneresetpw': `jika sudah melakukan reset password dari link Pusat Reset Password, lakukan login menggunakan password sementara yang diberikan, kemudian lakukan pergantian password pada halaman Profile Akun di bagian Ubah Kata Sandi
+  '#doneresetpw': `jika sudah melakukan reset password:
 
-letaknya di sini ya kak: https://prnt.sc/fDgslRZRhLE2 `,
+-segera login menggunakan password baru yang diberikan tim kami
+
+-segera ubah dengan password baru yang mudah Anda ingat
+
+-logout dari ID Anda, kemudian login kembali`,
   
   '#selamatwd': `selamat atas kemenangannya ya kak🤩 kami do'akan semoga mendapat JACKPOT MAXWIN di kesempatan berikutnya kak🥳🥳🥳
 jangan lupa ajak teman-temannya bermain di situs kami ya kak🥰😍 Withdraw berapapun pasti dibayar💸💸💸 `,
@@ -328,7 +332,7 @@ video wajib detail, dan jernih ya kak :)`,
 
 Silahkan ikuti langkah-langkah nya sesuai yang kami arahkan ya kak 🙏 `,
   
-  '#kalibrasiygbener': 'lakukan langkah kalibrasi dengan benar, sesuai arahan yang kami berikan kak. Tidak mungkin saldo tidak kembali jika sudah benar melakukan kalibrasinya kak. Jika saldo tidak kembali ke dompet utama, berarti kakak tidak melakukan kalibrasi dengan benar/tidak sesuai arahan kami 🙂 ',
+  '#kalibrasi2': 'lakukan langkah kalibrasi dengan benar, sesuai arahan yang kami berikan kak. Tidak mungkin saldo tidak kembali jika sudah benar melakukan kalibrasinya kak. Jika saldo tidak kembali ke dompet utama, berarti kakak tidak melakukan kalibrasi dengan benar/tidak sesuai arahan kami 🙂 ',
   
   '#carawd': `BERIKUT LANGKAH-LANGKAH PENARIKAN / WITHDRAW :
 

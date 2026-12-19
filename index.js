@@ -247,7 +247,7 @@ https://prnt.sc/HeeIdXsTdm4L (Tampilan Versi Dekstop / WEB)
 - Silakan diisi data rekening yang benar dan sesuai format reset yang sudah diisi sebelumnya, dan pastikan tidak ada kesalahan dalam pengisian data rekening kak
 - Jika sudah mengisi data rekening bisa ajukan kembali WD nya yah kaka ^^ `,
   
-  '#doneresetpassword': `jika sudah melakukan reset password dari link Pusat Reset Password, lakukan login menggunakan password sementara yang diberikan, kemudian lakukan pergantian password pada halaman Profile Akun di bagian Ubah Kata Sandi
+  '#doneresetpw': `jika sudah melakukan reset password dari link Pusat Reset Password, lakukan login menggunakan password sementara yang diberikan, kemudian lakukan pergantian password pada halaman Profile Akun di bagian Ubah Kata Sandi
 
 letaknya di sini ya kak: https://prnt.sc/fDgslRZRhLE2 `,
   

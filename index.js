@@ -576,6 +576,8 @@ Selamat mencoba, semoga berhasil kak🙏🏻😊 `,
   '#wdantri4': 'kami informasikan untuk saat ini proses withdraw kami sedang sangat-sangat ramai&padat ya kak🙏 namun semua withdraw juga sedang dalam proses sesuai antrian ya kak🥰 kami mohon kerjasama dan kesabarannya menunggu proses withdrawnya hingga sukses ya kak🥰 withdraw berapapun pasti kami bayar💸💸💸',
   
   '#wdantri5': 'mohon untuk ditunggu dan dicek secara berkala proses withdrawnya hingga sukses ya kak :) withdraw berapapun pasti kami bayar💸💸💸',
+
+  '#wdantri6': 'withdraw Anda akan segera kami proses, mohon untuk menunggu dan cek secara berkala pada EWALLET/BANK yang digunakan kak😉',
   
   '#wddone': `withdraw Anda sudah sukses dan berhasil kami proses ya kak🥰 silakan dicek & refresh pada EWALLET/M-Banking yang Anda gunakan kak😉
 

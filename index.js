@@ -44,7 +44,7 @@ const responses = {
 
   '#buktiqris': 'kirimkan screenshoot bukti transfernya dan perlihatkan detail transaksi-nya secara full yang menunjukkan waktu, tanggal, status transaksi, dan RRN/REF ya kak',
 
-  '#buktidetailbni': `Bukti detail BNI
+  '#buktiQRbni': `Bukti detail BNI
 -Riwayat
 -Bukti transaksi
 -Pilih jenis (semua atau trasnfer)
@@ -860,6 +860,7 @@ bot.command('list', async (ctx) => {
       kalibrasi: "⚙️ Kalibrasi",
       tutorial: "📚 Tutorial &amp; Cara",
       berita: "‼️ Berita",
+      bukti QRIS: "🌀 Bukti QRIS",
       lainnya: "📌 Lainnya"
     };
 
@@ -882,6 +883,7 @@ bot.command('list', async (ctx) => {
       else if (t.includes('kasar') || t.includes('marah')) { grouped.kasar.push(tag); }
       else if (t.includes('kalibrasi')) { grouped.kalibrasi.push(tag); }
       else if (t.includes('berita')) { grouped.berita.push(tag); }
+      else if (t.includes('buktiQR')) { grouped.buktiQR.push(tag); }
       else if (t.includes('tutor') || t.includes('tutorial') || t.includes('cara')) { grouped.tutorial.push(tag); }
       else { grouped.lainnya.push(tag); }
     });

@@ -860,7 +860,7 @@ bot.command('list', async (ctx) => {
       kalibrasi: "⚙️ Kalibrasi",
       tutorial: "📚 Tutorial &amp; Cara",
       berita: "‼️ Berita",
-      bukti QRIS: "🌀 Bukti QRIS",
+      buktiQR: "🌀 Bukti QRIS",
       lainnya: "📌 Lainnya"
     };
 

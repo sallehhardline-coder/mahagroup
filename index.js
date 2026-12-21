@@ -20,6 +20,10 @@ function saveHashtags(hashtags) {
 
 // Database Hashtag
 const responses = {
+  '#saldohilang': 'untuk saldo yang hilang mohon ditunggu dan dicek secara berkala ya kak, saldo tidak akan hilang dan pasti akan kembali ke dompet utama di ID Anda, kak🙂',
+
+  '#saldohilang2': 'untuk kendala saldo hilang/tersangkut setelah mengakses game yang sedang error, mohon ditunggu dan cek secara berkala hingga game dapat diakses kembali. Jika gamenya sudah normal, silakan lakukan kalibrasi untuk memindahkan saldo ke dompet utama, kak. Untuk saldonya dapat kami pastikan tetap aman ya, kak 🙂',
+
   '#cancelwddone': 'proses pembatalan withdraw telah selesai kak, dan saldo sudah kami kembalikan ke dompet utama ya kakak. Silakan dicek kembali kak',
   
   '#ajukanulangwd': 'withdraw kakak sudah kami cancel ya, silakan ajukan ulang withdrawnya kak🙂',
@@ -862,7 +866,7 @@ bot.command('list', async (ctx) => {
       kalibrasi: "⚙️ Kalibrasi",
       tutorial: "📚 Tutorial &amp; Cara",
       berita: "‼️ Berita",
-      buktiQR: "🌀 Bukti QRIS",
+      saldo: "💰 Saldo",
       lainnya: "📌 Lainnya"
     };
 
@@ -885,7 +889,7 @@ bot.command('list', async (ctx) => {
       else if (t.includes('kasar') || t.includes('marah')) { grouped.kasar.push(tag); }
       else if (t.includes('kalibrasi')) { grouped.kalibrasi.push(tag); }
       else if (t.includes('berita')) { grouped.berita.push(tag); }
-      else if (t.includes('buktiQR')) { grouped.buktiQR.push(tag); }
+      else if (t.includes('saldo')) || t.includes('saldohilang')) { grouped.buktiQR.push(tag); }
       else if (t.includes('tutor') || t.includes('tutorial') || t.includes('cara')) { grouped.tutorial.push(tag); }
       else { grouped.lainnya.push(tag); }
     });

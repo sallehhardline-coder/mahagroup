@@ -747,7 +747,7 @@ bot.command('add', async (ctx) => {
 
     let newTag = input.startsWith('#') ? input : `#${input}`;
 
-    ctx.reply('⏳ Sedang menyimpan...');
+    await ctx.reply('⏳ Sedang menyimpan...');
 
     // Ambil data hashtag (Aman untuk Array lokal maupun Objek GitHub)
     const res = await loadHashtags();
@@ -835,6 +835,38 @@ bot.start((ctx) => {
   ctx.reply('Butuh bantuan hashtag? Ketik /list ya ^^.\nDibuat oleh @shllwGrave 🗿');
 });
 
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+async function sendLongHtmlMessage(ctx, text, chunkSize = 3800) {
+  if (text.length <= chunkSize) {
+    return ctx.reply(text, { parse_mode: 'HTML' });
+  }
+
+  const lines = text.split('\n');
+  let current = '';
+
+  for (const line of lines) {
+    const candidate = current ? `${current}\n${line}` : line;
+    if (candidate.length > chunkSize) {
+      if (current) {
+        await ctx.reply(current, { parse_mode: 'HTML' });
+      }
+      current = line;
+    } else {
+      current = candidate;
+    }
+  }
+
+  if (current) {
+    await ctx.reply(current, { parse_mode: 'HTML' });
+  }
+}
+
 bot.command('list', async (ctx) => {
   try {
     const allHashtags = Object.keys(responses);
@@ -844,27 +876,27 @@ bot.command('list', async (ctx) => {
       cek: [], riwayat: [], reset: [], promo: [], vip: [],
       rollingan: [], deposit: [], withdraw: [], estimasi: [],
       clear: [], baca: [], bahas: [], followup: [], kasar: [],
-      kalibrasi: [], tutorial: [], berita: [], lainnya: []
+      kalibrasi: [], tutorial: [], berita: [], saldo: [], lainnya: []
     };
 
     // 2. Label Tampilan Kategori
     const labels = {
-      cek: "🔍 Cek &amp; Kendala",
+      cek: "🔍 Cek & Kendala",
       riwayat: "📜 Riwayat",
-      reset: "🔑 Reset Account &amp; Password",
+      reset: "🔑 Reset Account & Password",
       promo: "🎁 Promo",
       vip: "👑 VIP",
-      rollingan: "🎰 Rollingan &amp; Freeround",
-      deposit: "💳 Deposit &amp; QRIS",
-      withdraw: "💸 Withdraw &amp; Transaksi",
+      rollingan: "🎰 Rollingan & Freeround",
+      deposit: "💳 Deposit & QRIS",
+      withdraw: "💸 Withdraw & Transaksi",
       estimasi: "⏳ Estimasi",
       clear: "🧹 Clear Cache",
       baca: "📖 Baca",
       bahas: "💬 Bahas",
       followup: "🔄 Follow Up",
-      kasar: "⚠️ Kata Kasar &amp; Marah",
+      kasar: "⚠️ Kata Kasar & Marah",
       kalibrasi: "⚙️ Kalibrasi",
-      tutorial: "📚 Tutorial &amp; Cara",
+      tutorial: "📚 Tutorial & Cara",
       berita: "‼️ Berita",
       saldo: "💰 Saldo",
       lainnya: "📌 Lainnya"
@@ -901,18 +933,20 @@ bot.command('list', async (ctx) => {
         // Urutkan A-Z
         const sortedTags = tags.sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base' }));
 
-        message += `<b>${labels[key] || key}</b>\n`;
-        // Digabung pakai koma dan spasi
-        message += sortedTags.map(tag => `#${tag.replace(/^#+/, '')}`).join(', ') + '\n\n';
+        const labelText = escapeHtml(labels[key] || key);
+        const formattedTags = sortedTags
+          .map(tag => escapeHtml(`#${String(tag).replace(/^#+/, '')}`))
+          .join(', ');
+        message += `<b>${labelText}</b>\n${formattedTags}\n\n`;
       }
     }
     message += 'Ketik #namahashtag atau /namahashtag yang ada di list agar muncul isinya ya 😁';
 
-    // 5. Kirim Pesan ke Telegram
-    await ctx.reply(message, { parse_mode: 'HTML' });
+    // 5. Kirim Pesan ke Telegram (otomatis dipecah jika > 4096 karakter)
+    await sendLongHtmlMessage(ctx, message);
   } catch (error) {
     console.error('Error pada command /list:', error);
-    ctx.reply('Gagal mengambil daftar hashtag.');
+    await ctx.reply(`Gagal mengambil daftar hashtag. (${error.message})`);
   }
 });
 

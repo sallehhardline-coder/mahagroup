@@ -889,7 +889,7 @@ bot.command('list', async (ctx) => {
       else if (t.includes('kasar') || t.includes('marah')) { grouped.kasar.push(tag); }
       else if (t.includes('kalibrasi')) { grouped.kalibrasi.push(tag); }
       else if (t.includes('berita')) { grouped.berita.push(tag); }
-      else if (t.includes('saldo') || t.includes('saldohilang')) { grouped.buktiQR.push(tag); }
+      else if (t.includes('saldo') || t.includes('saldohilang')) { grouped.saldo.push(tag); }
       else if (t.includes('tutor') || t.includes('tutorial') || t.includes('cara')) { grouped.tutorial.push(tag); }
       else { grouped.lainnya.push(tag); }
     });

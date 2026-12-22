@@ -564,6 +564,8 @@ Selamat mencoba, semoga berhasil kak🙏🏻😊 `,
   '#tambahrek': 'tidak bisa untuk menambahkan rekening ya kak, 1 akun hanya 1 data rekening BANK/Ewallet saja kak😊 ',
   
   '#ewalletprem': 'silakan dipremiumkan terlebih dahulu ewallet yang Anda gunakan ya kak, agar mendapatkan limit bulanan yang lebih besar daripada ewallet yang belum premium 😊',
+
+  '#ewalletprem2': 'withdraw terkendala karena ewallet yang Anda gunakan belum premium kak, segera premiumkan agar dapat kami lanjutkan proses withdrawnya ya, kak😊',
   
   '#bahas': 'mohon maaf kakak kami tidak mengerti apa yang kakak maksud 😊 ',
   

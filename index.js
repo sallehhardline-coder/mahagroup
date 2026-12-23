@@ -320,13 +320,13 @@ Call Center: 1500 130
 
 Live Chat: Buka aplikasi SeaBank > Menu Saya > Chat dengan Customer Service `,
   
-  '#wdgamasuk': `jika memang withdraw Anda tidak masuk, kirimkan video rekam layarnya ya kak ^^
+  '#wdgamasuk': `jika memang withdraw Anda tidak masuk, kirimkan video rekam layarnya ya kak
 
 1. Masuk aplikasi Ewallet/Bank  
 2. Masuk profile aplikasi Ewallet/Bank, wajib terlihat nama rekening dan nomornya 
 3. Masuk Riwayat Transaksi/Mutasi dan discroll secara perlahan ke bawah sampai melewati batas tanggal withdraw Anda kak
 
-video wajib detail, dan jernih ya kak :)`,
+video wajib detail, dan jernih ya kak 🙂`,
   
   '#kalibrasi': `Cara untuk mengembalikan saldo ke dompet utama/kalibrasi:
 

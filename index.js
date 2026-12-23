@@ -737,6 +737,8 @@ Contohnya seperti ini kak: https://prnt.sc/wTRiAAMr8_76`,
 
   '#namapengirim': 'tolong sebutkan nama pengirimnya, agar dapat kami cek kak',
 
+  '#qrisdouble': 'barcode QRIS hanya untuk 1x transaksi kak. Jika Anda menggunakan 1 barcode untuk 2x transaksi, maka hanya transaksi pertama yang sukses, dan transaksi kedua tidak akan sukses. Saldo akan tetap terpotong, dan akan kembali ke EWALLET/BANK yang Anda gunakan',
+
 
 };
 

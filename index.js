@@ -792,37 +792,53 @@ bot.on('text', async (ctx, next) => {
 
     const notRegisteredMsg = 'Hashtag tidak terdaftar, silakan lihat #list terlebih dahulu';
 
-    // Ambil data hashtag dari responses + hashtags.json (jika ada)
-    const rawData = await loadHashtags();
-    const fileHashtags = Array.isArray(rawData)
-      ? rawData
-      : (rawData && Array.isArray(rawData.hashtags) ? rawData.hashtags : []);
+    // Normalisasi teks agar selalu berawalan '#' (support /, #, maupun polos tanpa simbol)
+    let cleanTag = text;
+    if (cleanTag.startsWith('/')) {
+      cleanTag = '#' + cleanTag.slice(1);
+    } else if (!cleanTag.startsWith('#')) {
+      cleanTag = '#' + cleanTag;
+    }
 
-    const allKnownTags = new Set([
-      ...Object.keys(responses).map(k => k.toLowerCase()),
-      ...fileHashtags.map(t => (t.startsWith('#') ? t : `#${t}`).toLowerCase())
-    ]);
-
-    // 1. Jika input diawali '#' atau '/' -> cek exact match di responses
-    if (text.startsWith('#') || text.startsWith('/')) {
-      const cleanTag = ('#' + text.slice(1)).toLowerCase();
-
+    // 1. CEK DULU: Apakah ada isi pesan di objek responses (Case-Insensitive)
+    if (typeof responses !== 'undefined' && responses) {
       const foundKey = Object.keys(responses).find(
-        (key) => key.toLowerCase() === cleanTag
+        (key) => key.toLowerCase() === cleanTag.toLowerCase()
       );
 
       if (foundKey && responses[foundKey]) {
         return ctx.reply(responses[foundKey]);
       }
+    }
 
-      if (allKnownTags.has(cleanTag)) {
-        return ctx.reply(notRegisteredMsg);
-      }
+    // 2. JIKA TIDAK ADA RESPONS: Cek hashtags.json & pencarian list hashtag
+    const rawData = await loadHashtags();
+    const hashtags = Array.isArray(rawData)
+      ? rawData
+      : (rawData && Array.isArray(rawData.hashtags) ? rawData.hashtags : []);
 
+    const hasExactInJson = hashtags.some(
+      tag => (tag.startsWith('#') ? tag : `#${tag}`).toLowerCase() === cleanTag.toLowerCase()
+    );
+
+    if (hasExactInJson) {
       return ctx.reply(notRegisteredMsg);
     }
 
-    // 2. Jika TIDAK diawali '#' maupun '/' (misal: "daftarbaru", "cek", dll.)
+    if (text.startsWith('/') || text.startsWith('#')) {
+      const keyword = text.replace(/^[/#]/, '').toLowerCase();
+      if (!keyword) return ctx.reply(notRegisteredMsg);
+
+      const matches = hashtags.filter(tag =>
+        tag.replace(/^#/, '').toLowerCase().startsWith(keyword)
+      );
+
+      if (matches.length > 0) {
+        return ctx.reply(`🔍 Pilihan Hashtag untuk "${keyword}":\n\n${matches.join(', ')}`);
+      }
+    }
+
+    // 3. Jika tetap tidak terdaftar (baik pakai /, #, maupun polos)
     return ctx.reply(notRegisteredMsg);
   } catch (err) {
     console.error('❌ Error di text handler:', err.message);

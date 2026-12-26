@@ -790,45 +790,40 @@ bot.on('text', async (ctx, next) => {
       return next();
     }
 
-   // Normalisasi teks agar selalu berawalan '#'
-let cleanTag = text.trim();
-if (cleanTag.startsWith('/')) {
-  cleanTag = '#' + cleanTag.slice(1);
-} else if (!cleanTag.startsWith('#')) {
-  cleanTag = '#' + cleanTag;
-}
+    const notRegisteredMsg = 'Hashtag tidak terdaftar, silakan lihat #list terlebih dahulu';
 
-// 1. CEK DULU: Apakah ada isi pesan di objek responses (Case-Insensitive)
-if (typeof responses !== 'undefined' && responses) {
-  // Cari key secara akurat tanpa terpengaruh huruf besar/kecil
-  const foundKey = Object.keys(responses).find(
-    (key) => key.toLowerCase() === cleanTag.toLowerCase()
-  );
+    // Ambil data hashtag dari responses + hashtags.json (jika ada)
+    const rawData = await loadHashtags();
+    const fileHashtags = Array.isArray(rawData)
+      ? rawData
+      : (rawData && Array.isArray(rawData.hashtags) ? rawData.hashtags : []);
 
-  if (foundKey && responses[foundKey]) {
-    return ctx.reply(responses[foundKey]);
-  }
-}
+    const allKnownTags = new Set([
+      ...Object.keys(responses).map(k => k.toLowerCase()),
+      ...fileHashtags.map(t => (t.startsWith('#') ? t : `#${t}`).toLowerCase())
+    ]);
 
-    // 2. JIKA TIDAK ADA RESPONS: Lakukan pencarian list hashtag
-    if (text.startsWith('/') || text.startsWith('#')) {
-      const keyword = text.replace(/^[/]/, '').toLowerCase();
-      if (!keyword) return;
+    // 1. Jika input diawali '#' atau '/' -> cek exact match di responses
+    if (text.startsWith('#') || text.startsWith('/')) {
+      const cleanTag = ('#' + text.slice(1)).toLowerCase();
 
-      // Ambil data hashtag
-      const rawData = await loadHashtags();
-      const hashtags = Array.isArray(rawData) ? rawData : (rawData && rawData.hashtags ? rawData.hashtags : []);
-
-      const matches = hashtags.filter(tag =>
-        tag.replace('#', '').toLowerCase().startsWith(keyword)
+      const foundKey = Object.keys(responses).find(
+        (key) => key.toLowerCase() === cleanTag
       );
 
-      if (matches.length > 0) {
-        return ctx.reply(`🔍 Pilihan Hashtag untuk "${keyword}":\n\n${matches.join(', ')}`);
-      } else {
-        return ctx.reply(`❌ Hashtag atau perintah ${text} tidak ditemukan.`);
+      if (foundKey && responses[foundKey]) {
+        return ctx.reply(responses[foundKey]);
       }
+
+      if (allKnownTags.has(cleanTag)) {
+        return ctx.reply(notRegisteredMsg);
+      }
+
+      return ctx.reply(notRegisteredMsg);
     }
+
+    // 2. Jika TIDAK diawali '#' maupun '/' (misal: "daftarbaru", "cek", dll.)
+    return ctx.reply(notRegisteredMsg);
   } catch (err) {
     console.error('❌ Error di text handler:', err.message);
   }
